@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Abdelillahx9 👋
 
-<!--
-**abdelillahx9/abdelillahx9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer with a broad technical range — from web applications to systems programming and automation.
 
-Here are some ideas to get you started:
+## What I Work With
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend**
+- PHP / Laravel
+- Python (FastAPI)
+- Java (including Minecraft mod development)
+- C++
+
+**Frontend**
+- React, TypeScript, JavaScript
+- Tailwind CSS, Vite
+
+**Other**
+- Docker, Linux
+- Basic exploit development / security fundamentals
+- Data science tooling (PyTorch, scikit-learn, Streamlit)
+
+## About
+
+I like working across the full stack — building APIs and backend logic just as much as UI, with some game development and low-level systems work on the side. Most of what's here is self-directed, project-based learning: pick something, build it, break it, fix it.
+
+Currently exploring: automation workflows, and expanding backend/security knowledge.
+
+---
+📫 Reach me via abdelillahx9@gmail.com
